@@ -189,6 +189,15 @@ We are starting with one focused problem: **the information gap between a custom
 
 **Repairo — Arrive Better Prepared.**
 
+---
+
+## 10. Project Documentation
+
+- [Full Product Report](https://drive.google.com/file/d/1gGo0kauNbpS8EKH1ige7m-KogBDsMAUE/view?usp=sharing) – Detailed documentation covering the product, workflow, features, AI approach, technical architecture, MVP scope and risks.
+- [Problem Statement & Supporting Evidence](https://drive.google.com/file/d/1wCOgUkPHIOzBygVPIuhej9sE4mBnetSd/view?usp=sharing) – Problem analysis supported by research, data and evidence.
+
+---
+
 ### References
 
 1. [CEEW — Perceptions of Refrigeration and Air-conditioning Service Technicians (2023)](https://www.ceew.in/publications/india-cooling-action-plan-and-air-conditioning-service-sector-perceptions)
